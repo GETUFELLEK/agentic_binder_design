@@ -1,0 +1,43 @@
+campaign:
+  name: sanitized_agentic_binder_campaign
+  output_root: /path/to/private/output_root
+
+target:
+  target_pdb: /path/to/private/target_patch_chainT.pdb
+  target_chain: T
+  target_sequence_env: TARGET_PATCH_SEQUENCE
+  epitope_core:
+    start: 36
+    end: 43
+  epitope_broad:
+    start: 33
+    end: 49
+
+antibody:
+  heavy_chain: H
+  light_chain: L
+  heavy_length: 116
+  light_length: 107
+  h3_free_positions: [99, 100, 101, 102, 103, 104, 105]
+  l3_free_positions: [89, 90, 91, 92, 93, 94, 95, 96, 97]
+
+design_arms:
+  expA:
+    label: H3only
+    free_loops: [H3]
+  expB:
+    label: L3only
+    free_loops: [L3]
+  expC:
+    label: H3L3combined
+    free_loops: [H3, L3]
+
+af3:
+  model_seed: 42
+  gpu_devices: "1,2,3"
+  num_gpus: 3
+
+triage:
+  contact_cutoff_angstrom: 4.5
+  clash_cutoff_angstrom: 2.1
+  desired_iptm: 0.86

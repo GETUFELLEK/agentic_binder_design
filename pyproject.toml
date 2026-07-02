@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentic-binder-design-portfolio"
+version = "0.1.0"
+description = "Sanitized portfolio code for an agentic antibody binder design workflow"
+requires-python = ">=3.10"
+dependencies = [
+  "biopython>=1.80",
+  "freesasa>=2.2",
+  "numpy>=1.24",
+  "pyyaml>=6.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

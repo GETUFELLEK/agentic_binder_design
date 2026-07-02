@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Logs and runtime files
+*.log
+*.pid
+logs/
+tmp/
+temp/
+
+# Biological sequence and structure artifacts
+*.fa
+*.fasta
+*.faa
+*.fastq
+*.pdb
+*.cif
+*.mmcif
+*.bcif
+*.sdf
+*.mol2
+
+# AF3 / structure prediction artifacts
+*_summary_confidences.json
+*_confidences.json
+*_ranking_scores.csv
+af3_out/
+af3_jsons/
+msa_output/
+selected_sample/
+
+# Generated campaign outputs
+outputs/
+runs/
+diffusion/
+mpnn/
+selected_fastas/
+filtered_af3_inputs/
+packaged_top_sets/
+wetlab/
+
+# Metrics that may identify unpublished candidates
+*.csv
+*.tsv
+*.xlsx
+*.parquet
+
+# Model weights and large binary files
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.npz
+*.npy
+
+# Local configs may contain paths or secrets
+*.local.yaml
+*.local.yml
+*.env
+
